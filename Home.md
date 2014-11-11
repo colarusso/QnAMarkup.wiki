@@ -7,7 +7,7 @@ A QnA Markup editor and interpreter. You can see a live implementation at [www.Q
 A collection of QnA projects can be found on the [Gallery](https://github.com/colarusso/QnAMarkup/wiki/gallery) page of this wiki, contributions welcome.
 
 ###Syntax
-QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkdown.org](http://www.qnamarkup.org). This description as accompanied by a number of simple code examples. 
+QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkdown.org](http://www.qnamarkup.org). This description is accompanied by a number of simple code examples. 
 
 Installation Instructions
 -----
