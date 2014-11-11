@@ -9,13 +9,13 @@ A collection of QnA projects can be found on the [Gallery Page](https://github.c
 ###Syntax
 QnA Syntax is described in detail at http://www.qnamarkup.org/syntax/ This description as accompanied by a number of simple code examples. 
 
-Install Instructions
+Installation Instructions
 -----
 1. Download this repo to a server running [php](http://php.net/).
 2. Edit `/lib/config.php`, replacing the example URL and setting other variables as appropriate.
-3. That's it. You're readdy to start created interactive QnAs.
+3. That's it. You're ready to start created interactive QnAs.
 
 License
 ----
-MIT
+[MIT](https://github.com/colarusso/QnAMarkup/blob/master/LICENSE) 
 
