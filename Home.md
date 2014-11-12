@@ -14,7 +14,7 @@ Installation Instructions
 It's easy to install a local QnA instance, just:
 
 1. Download this repo to a server running [php](http://php.net/).
-2. Edit `/lib/config.php`, replacing the example URL and setting other variables as appropriate.
+2. Edit `lib/config.php`, replacing the example URL and setting other variables as appropriate.
 3. That's it. You're ready to start created interactive QnAs.
 
 License
