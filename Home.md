@@ -1,13 +1,13 @@
 QnAMarkup
 =========
-QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language) for people with little or no programing experience. It was designed with attorneys in mind, and transforms blocks of nested text into interactive QnAs. These QnAs can be used as stand-alone [expert systems](https://en.wikipedia.org/wiki/Expert_system) or in the aid of rule-based document construction ([for example](http://www.qnamarkup.org/syntax/#docs)). You can see a live implementation of the QnA Markup editor and interpreter at [www.QnAMarkup.org](http://www.qnamarkup.org).
+QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language) for people with little or no programing experience. It was designed with attorneys in mind and transforms blocks of nested text into interactive QnAs. These QnAs can be used as stand-alone [expert systems](https://en.wikipedia.org/wiki/Expert_system) or in the aid of rule-based document construction ([for example](http://www.qnamarkup.org/syntax/#docs)). You can see a live implementation of a QnA Markup editor and interpreter at [www.QnAMarkup.org](http://www.qnamarkup.org).
 
 ###Gallery
 
 A collection of QnA projects can be found on the [Gallery](https://github.com/colarusso/QnAMarkup/wiki/gallery) page of this wiki, contributions welcome.
 
 ###Syntax
-QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkdown.org](http://www.qnamarkup.org). These descriptions are accompanied by a number of live QnA examples, including code and output. 
+QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkup.org](http://www.qnamarkup.org). These descriptions are accompanied by a number of live QnA examples, including sample code and output. 
 
 Installation Instructions
 -----
