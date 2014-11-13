@@ -1,6 +1,6 @@
 QnAMarkup
 =========
-QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language) for people with little or no programing experience. It was designed with attorneys in mind and transforms blocks of nested text into interactive QnAs. These QnAs can be used as stand-alone [expert systems](https://en.wikipedia.org/wiki/Expert_system) or in the aid of rule-based document construction ([see example](http://www.qnamarkup.org/syntax/#docs)). You can see a live implementation of a QnA Markup editor and interpreter at [www.QnAMarkup.org](http://www.qnamarkup.org).
+QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language) for people with little or no programing experience. It was designed with attorneys in mind and transforms blocks of nested text into interactive QnAs. These QnAs can be used as stand-alone [expert systems](https://en.wikipedia.org/wiki/Expert_system) or in the aid of rule-based document construction ([see example](http://www.qnamarkup.org/syntax/#santa)). You can see a live implementation of a QnA Markup editor and interpreter at [www.QnAMarkup.org](http://www.qnamarkup.org).
 
 ###Gallery
 
