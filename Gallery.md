@@ -1,1 +1,11 @@
-This space is intended to showcase QnA examples other than those found on the project's [Syntax](http://www.qnamarkup.org/syntax/) page. Please, add your own. If you'd like to share an example, but need a place to serve it, you can make a pull request on this project's 'gh-branch' to either: (1) add the project's HTML output to "[./QnAMarkup/examples/output/](https://github.com/colarusso/QnAMarkup/tree/gh-pages/examples/output)"; or (2) add the project's QnA source to "[./QnAMarkup/examples/source/](https://github.com/colarusso/QnAMarkup/tree/gh-pages/examples/source)". If you choose the latter, you'll need to pass the source through a QnA interpreter.
+This space is intended to showcase QnA examples other than those found on the project's [Syntax](http://www.qnamarkup.org/syntax/) page. Please, add your own.
+
+#### Examples
+
+1. [Shall we play a game?](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/game.txt&col_width=320) 
+1. [Write a letter to Santa.](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/santa.txt&col_width=320)
+1. [How to title a Law Journal Article/Note](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/law_journal.txt&col_width=320) (based on [this flowchart](http://www.davidcolarusso.com/flowcharts/15/))
+ 
+####Hosting your QnA
+
+If you'd like to share an example, but need a place to host it, you can make a pull request on this project's 'gh-branch' and either: (1) add the project's HTML output to "[./QnAMarkup/examples/output/](https://github.com/colarusso/QnAMarkup/tree/gh-pages/examples/output)"; or (2) add the project's QnA source to "[./QnAMarkup/examples/source/](https://github.com/colarusso/QnAMarkup/tree/gh-pages/examples/source)". If you choose the latter, you'll need to pass the source through a QnA interpreter before linking to it above.
