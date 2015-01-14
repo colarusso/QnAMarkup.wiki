@@ -6,7 +6,7 @@ QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language)
 
 A collection of QnA projects can be found on the [Gallery](https://github.com/colarusso/QnAMarkup/wiki/gallery) page of this wiki, contributions welcome.
 
-###Syntax
+###Syntax &amp; Usage
 QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkup.org](http://www.qnamarkup.org). These descriptions are accompanied by a number of live QnA examples, including sample code and output. 
 
 Installation Instructions
