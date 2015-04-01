@@ -7,7 +7,7 @@ This space is intended to showcase QnAs in action. Please, add your own.
 
 ####Studious Examples
  1. [Massachusetts Personal Injury Protection Benefits Tool](http://www.lawlab.io/PIP.html)
-
+ 2. [Suffolk Law School Student Projects](http://suffolklawsba.com/projects/)
  
 ####Hosting your QnA
 
