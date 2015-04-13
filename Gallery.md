@@ -1,4 +1,4 @@
-This space is intended to showcase QnAs in action. Please, add your own.
+This space is intended to showcase QnAs in action. Please, add your own. If you're interested in finding a hackathon or class involving QnA, check out [Law as Code.org](http://www.lawascode.org).
 
 ####Playful Examples
  1. [Shall we play a game?](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/game.txt&col_width=320) 
