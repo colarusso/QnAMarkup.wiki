@@ -6,6 +6,7 @@ This space is intended to showcase QnAs in action. Please, add your own. If you'
  1. [Write a letter to Santa.](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/santa.txt&col_width=320)
 
 ####Studious Examples
+ 1. [Committee for Public Counsel Services Interactive Site Search](https://www.publiccounsel.net/QnA/main-standalone.html)
  1. [Massachusetts Personal Injury Protection Benefits Tool](http://www.lawlab.io/PIP.html)
  2. [Suffolk Law School Student Projects](http://suffolklawsba.com/projects/) (3 examples)
  
