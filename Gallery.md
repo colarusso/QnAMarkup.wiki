@@ -1,4 +1,4 @@
-This space is intended to showcase QnAs in action. Please, add your own. If you're interested in finding a hackathon or class involving QnA, check out [Law as Code.org](http://www.lawascode.org).
+This space is intended to showcase QnAs in action. Please, add your own examples and links.
 
 ####Playful Examples
  1. [Shall we play a game?](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/game.txt&col_width=320) 
@@ -8,7 +8,25 @@ This space is intended to showcase QnAs in action. Please, add your own. If you'
 ####Studious Examples
  1. [Committee for Public Counsel Services Interactive Site Search](https://www.publiccounsel.net/QnA/main-standalone.html)
  1. [Massachusetts Personal Injury Protection Benefits Tool](http://www.lawlab.io/PIP.html)
- 2. [Suffolk Law School Student Projects](http://suffolklawsba.com/projects/) (3 examples)
+ 1. [Suffolk Law School Student Projects](http://suffolklawsba.com/projects/) (3 examples)
+ 1. [Filing for Bankruptcy, Mass Legal Help](http://www.masslegalhelp.org/consumer/filing-for-bankruptcy) (in right column)
+
+####Hackathons et al.
+The following is a list of classes and legal hackathons that have made or plan to make use of QnA.
+
+#####On Deck
+1. [Lawyering in an Age of Smart Machines](https://www.suffolk.edu/law/academics/degrees/jd/23600.php?CourseID=571)
+1. [Decision Making and Choice Management](http://www.suffolk.edu/law/academics/degrees/jd/23600.php?CourseID=640)
+
+#####Past
+1. [Laboratory Seminar in Applied Design & Legal Empowerment](http://nulawlab.org/view/laboratory-seminar-in-applied-design-legal-empowerment)
+1. [Lawyering in an Age of Smart Machines](https://www.suffolk.edu/law/academics/degrees/jd/23600.php?CourseID=571)
+1. [2015 ABA/NLADA Equal Justice Works Conference](http://www.lawascode.org/ejc/)
+1. [ABA Techshow & MIT Media Lab Online Legal Appathon](http://law.mit.edu/Appathon)
+1. [LITSA Hackathon](http://suffolklawsba.com/hackathon/)
+1. [Coding and Law: Empowering Practice through Software Development](https://www.bostonbar.org/membership/events/event-details?ID=18144)
+1. [6.S086: Law is Code](http://courses.csail.mit.edu/iap/lawiscode/)
+1. [PrototypeJam](https://law.mit.edu/prototypejam)
  
 ####Hosting your QnA
 
