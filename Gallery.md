@@ -8,6 +8,7 @@ This space is intended to showcase QnAs in action. Please, add your own examples
 ####Studious Examples
  1. [Committee for Public Counsel Services Interactive Site Search](https://www.publiccounsel.net/QnA/main-standalone.html)
  1. [Massachusetts Personal Injury Protection Benefits Tool](http://www.lawlab.io/PIP.html)
+ 1. [Suffolk Law School Student Projects, LASM Fall 2016.](https://github.com/colarusso/QnAMarkup/blob/gh-pages/examples/source/LASM-2016/readme.md) (12 examples)
  1. [Suffolk Law School Student Projects](http://suffolklawsba.com/projects/) (3 examples)
  1. [Filing for Bankruptcy, Mass Legal Help](http://www.masslegalhelp.org/consumer/filing-for-bankruptcy) (in right column)
 
