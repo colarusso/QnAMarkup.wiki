@@ -2,15 +2,15 @@ QnAMarkup
 =========
 QnA is a simple [markup language](https://en.wikipedia.org/wiki/Markup_language) for people with little or no programing experience. It was designed with attorneys in mind and transforms blocks of nested text into interactive QnAs. These QnAs can be used as stand-alone [expert systems](https://en.wikipedia.org/wiki/Expert_system) or in the aid of rule-based document construction ([see example](http://www.qnamarkup.org/syntax/#santa)). You can find a live implementation of a QnA Markup editor and interpreter at [www.QnAMarkup.org](http://www.qnamarkup.org).
 
+### Syntax &amp; Usage
 
-###Syntax &amp; Usage
-QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkup.org](http://www.qnamarkup.org). These descriptions are accompanied by a number of live QnA examples, including sample code and output. 
+QnA Syntax is described in detail on the [Syntax](http://www.qnamarkup.org/syntax/) page of [www.QnAMarkup.org](http://www.qnamarkup.org). These descriptions are accompanied by a number of live QnA examples, including sample code and output.
 
-###Gallery
+### Gallery
 
 A collection of QnA projects can be found on the [Gallery](https://github.com/colarusso/QnAMarkup/wiki/gallery) page of this wiki, contributions welcome.
 
-###Hackathons and Classes
+### Hackathons and Classes
 
 A collection of classes and legal hackathons making use of QnA can be found at [Law as Code.org](http://www.lawascode.org)
 
