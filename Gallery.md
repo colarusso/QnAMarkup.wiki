@@ -1,9 +1,9 @@
 This space is intended to showcase QnAs in action. Please, add your own examples and links.
 
 #### Playful Examples
- 1. [Shall we play a game?](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/game.txt&col_width=320) 
- 1. [How to title a law journal article/note](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/law_journal.txt&col_width=320) (based on [this flowchart](http://www.davidcolarusso.com/flowcharts/15/))
- 1. [Write a letter to Santa.](http://www.qnamarkup.org/i/?source=http://colarusso.github.io/QnAMarkup/examples/source/santa.txt&col_width=320)
+ 1. [Shall we play a game?](https://www.qnamarkup.org/i/?source=https://colarusso.github.io/QnAMarkup/examples/source/game.txt&col_width=320) 
+ 1. [How to title a law journal article/note](https://www.qnamarkup.org/i/?source=https://colarusso.github.io/QnAMarkup/examples/source/law_journal.txt&col_width=320) (based on [this flowchart](http://www.davidcolarusso.com/flowcharts/15/))
+ 1. [Write a letter to Santa.](http:s//www.qnamarkup.org/i/?source=https://colarusso.github.io/QnAMarkup/examples/source/santa.txt&col_width=320)
 
 #### Studious Examples
  1. [Committee for Public Counsel Services Interactive Site Search](https://www.publiccounsel.net/QnA/main-standalone.html)
